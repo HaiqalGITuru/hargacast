@@ -1,0 +1,43 @@
+{
+  "last_actual_month": "2026-10-01",
+  "last_actual_yoy": 1.92,
+  "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+  "interval": 0.8,
+  "next_month": {
+    "month": "2026-11-01",
+    "yoy": 2.118,
+    "lo": 1.811,
+    "hi": 2.538
+  },
+  "in_6_months": {
+    "month": "2027-04-01",
+    "yoy": 1.49,
+    "lo": 0.349,
+    "hi": 3.069
+  },
+  "in_12_months": {
+    "month": "2027-10-01",
+    "yoy": 1.72,
+    "lo": -0.555,
+    "hi": 3.974
+  },
+  "annual_average_current_year": {
+    "year": 2026,
+    "inflation": 1.84,
+    "months_published": 10
+  },
+  "peak": {
+    "month": "2026-11-01",
+    "yoy": 2.118
+  },
+  "all_models_12m": {
+    "Naive (inflation persists)": 1.925,
+    "Seasonal naive": 1.925,
+    "ETS": 1.205,
+    "SARIMA": 2.015,
+    "Ridge (direct)": 1.944,
+    "Ridge + PPI (direct)": 1.942,
+    "Gradient boosting + PPI": 2.837,
+    "Ensemble (ETS + SARIMA + Ridge+PPI)": 1.72
+  }
+}

@@ -1,0 +1,1051 @@
+{
+  "benchmark": "Naive (inflation persists)",
+  "n_origins": 129,
+  "first_origin": "2016-01-01",
+  "last_origin": "2026-09-01",
+  "by_model_h": [
+    {
+      "model": "ETS",
+      "h": 1,
+      "mae": 0.28164584820506505,
+      "rmse": 0.44505201158998325,
+      "bias": -0.041764191536448246,
+      "n": 129
+    },
+    {
+      "model": "ETS",
+      "h": 3,
+      "mae": 0.5948457635934604,
+      "rmse": 0.8703333367127007,
+      "bias": -0.13568496518642775,
+      "n": 127
+    },
+    {
+      "model": "ETS",
+      "h": 6,
+      "mae": 0.8689013333857248,
+      "rmse": 1.231700815563054,
+      "bias": -0.2817310930877353,
+      "n": 124
+    },
+    {
+      "model": "ETS",
+      "h": 12,
+      "mae": 1.4394539617557345,
+      "rmse": 1.8311629234910956,
+      "bias": -0.5390523979122582,
+      "n": 118
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 1,
+      "mae": 0.2476937880778348,
+      "rmse": 0.41872783407870373,
+      "bias": 0.002233245602203923,
+      "n": 129
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 3,
+      "mae": 0.5562935990913237,
+      "rmse": 0.8691779091474173,
+      "bias": -0.009391907368809217,
+      "n": 127
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 6,
+      "mae": 0.8223694278182374,
+      "rmse": 1.2008978111431534,
+      "bias": -0.03789358269359361,
+      "n": 124
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 12,
+      "mae": 1.321059943556174,
+      "rmse": 1.736808282307239,
+      "bias": -0.003998563797267456,
+      "n": 118
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 1,
+      "mae": 0.27699110095234425,
+      "rmse": 0.44286853681223476,
+      "bias": 0.012927513292185194,
+      "n": 129
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 3,
+      "mae": 0.6882029009809956,
+      "rmse": 0.9942585220919173,
+      "bias": -0.05614473733797184,
+      "n": 127
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 6,
+      "mae": 1.0750454914427254,
+      "rmse": 1.494080255414016,
+      "bias": -0.13224470812465813,
+      "n": 124
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 12,
+      "mae": 1.7406515681505061,
+      "rmse": 2.149848818553552,
+      "bias": -0.042884984332158566,
+      "n": 118
+    },
+    {
+      "model": "Naive (inflation persists)",
+      "h": 1,
+      "mae": 0.26951336400384757,
+      "rmse": 0.45271256576467356,
+      "bias": 0.005946510763069382,
+      "n": 129
+    },
+    {
+      "model": "Naive (inflation persists)",
+      "h": 3,
+      "mae": 0.634265530289835,
+      "rmse": 0.9742993688497988,
+      "bias": 0.005954731520146438,
+      "n": 127
+    },
+    {
+      "model": "Naive (inflation persists)",
+      "h": 6,
+      "mae": 1.0272605121673093,
+      "rmse": 1.4146688933740295,
+      "bias": 0.001911430215198093,
+      "n": 124
+    },
+    {
+      "model": "Naive (inflation persists)",
+      "h": 12,
+      "mae": 1.7631805486005443,
+      "rmse": 2.266626884868521,
+      "bias": 0.034971578528698394,
+      "n": 118
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 1,
+      "mae": 0.2560260487254039,
+      "rmse": 0.438071848586561,
+      "bias": 0.020584766377679982,
+      "n": 129
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 3,
+      "mae": 0.5642041756260145,
+      "rmse": 0.8807973771388475,
+      "bias": 0.06848373658472322,
+      "n": 127
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 6,
+      "mae": 0.8694727578070329,
+      "rmse": 1.2362071930763736,
+      "bias": 0.10683416549224417,
+      "n": 124
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 12,
+      "mae": 1.4667906543270475,
+      "rmse": 1.9038307365880816,
+      "bias": 0.3735027935484014,
+      "n": 118
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 1,
+      "mae": 0.26302172482437136,
+      "rmse": 0.4268631369789707,
+      "bias": 0.0297276034495456,
+      "n": 129
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 3,
+      "mae": 0.5903433807296371,
+      "rmse": 0.8881577006856479,
+      "bias": 0.0488352729192694,
+      "n": 127
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 6,
+      "mae": 0.8906298450998774,
+      "rmse": 1.2555071316712427,
+      "bias": 0.05588179306642035,
+      "n": 124
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 12,
+      "mae": 1.417985709438526,
+      "rmse": 1.8467540899459807,
+      "bias": 0.28445201414470844,
+      "n": 118
+    },
+    {
+      "model": "SARIMA",
+      "h": 1,
+      "mae": 0.25817691920115965,
+      "rmse": 0.4302392306105335,
+      "bias": 0.01893054463500147,
+      "n": 129
+    },
+    {
+      "model": "SARIMA",
+      "h": 3,
+      "mae": 0.5756481424160003,
+      "rmse": 0.9267457517931534,
+      "bias": 0.05935689920605649,
+      "n": 127
+    },
+    {
+      "model": "SARIMA",
+      "h": 6,
+      "mae": 0.8568970834271668,
+      "rmse": 1.2405091706571112,
+      "bias": 0.11367707927404941,
+      "n": 124
+    },
+    {
+      "model": "SARIMA",
+      "h": 12,
+      "mae": 1.356503831282426,
+      "rmse": 1.7719427076429535,
+      "bias": 0.2468102908611338,
+      "n": 118
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 1,
+      "mae": 0.3817572904811173,
+      "rmse": 0.6171249211701817,
+      "bias": 0.012416436005671466,
+      "n": 129
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 3,
+      "mae": 0.8583108424990396,
+      "rmse": 1.2760491789890553,
+      "bias": 0.03700638153087685,
+      "n": 127
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 6,
+      "mae": 1.1740132395945184,
+      "rmse": 1.6606953041592942,
+      "bias": 0.03840191245663114,
+      "n": 124
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 12,
+      "mae": 1.7631805486005443,
+      "rmse": 2.266626884868521,
+      "bias": 0.034971578528698394,
+      "n": 118
+    }
+  ],
+  "by_period": [
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "ETS",
+      "h": 1,
+      "mae": 0.31575821516533453
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "ETS",
+      "h": 3,
+      "mae": 0.6419624399732596
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "ETS",
+      "h": 6,
+      "mae": 0.8772720476922079
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "ETS",
+      "h": 12,
+      "mae": 1.4819389259528137
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 1,
+      "mae": 0.2888401654918055
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 3,
+      "mae": 0.5867891680360368
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 6,
+      "mae": 0.8659422553962672
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 12,
+      "mae": 1.5579031777395451
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Gradient boosting + PPI",
+      "h": 1,
+      "mae": 0.34104737051083944
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Gradient boosting + PPI",
+      "h": 3,
+      "mae": 0.7388914803684504
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Gradient boosting + PPI",
+      "h": 6,
+      "mae": 1.019589037520183
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Gradient boosting + PPI",
+      "h": 12,
+      "mae": 1.6048229333847817
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Naive (inflation persists)",
+      "h": 1,
+      "mae": 0.32279093028342504
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Naive (inflation persists)",
+      "h": 3,
+      "mae": 0.6498405189587422
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Naive (inflation persists)",
+      "h": 6,
+      "mae": 1.067550202319058
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Naive (inflation persists)",
+      "h": 12,
+      "mae": 1.9370414710161243
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge (direct)",
+      "h": 1,
+      "mae": 0.3118058729452123
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge (direct)",
+      "h": 3,
+      "mae": 0.628304948529438
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge (direct)",
+      "h": 6,
+      "mae": 0.9801667759520851
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge (direct)",
+      "h": 12,
+      "mae": 1.8007923126487861
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge + PPI (direct)",
+      "h": 1,
+      "mae": 0.3150879538140355
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge + PPI (direct)",
+      "h": 3,
+      "mae": 0.6192169269787823
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge + PPI (direct)",
+      "h": 6,
+      "mae": 0.9688690012071668
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Ridge + PPI (direct)",
+      "h": 12,
+      "mae": 1.6977319701807092
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "SARIMA",
+      "h": 1,
+      "mae": 0.3114433664761358
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "SARIMA",
+      "h": 3,
+      "mae": 0.6157963075539298
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "SARIMA",
+      "h": 6,
+      "mae": 0.9379509765858097
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "SARIMA",
+      "h": 12,
+      "mae": 1.5527331253023346
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Seasonal naive",
+      "h": 1,
+      "mae": 0.44383849957746585
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Seasonal naive",
+      "h": 3,
+      "mae": 0.9032271961236995
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Seasonal naive",
+      "h": 6,
+      "mae": 1.32588842583407
+    },
+    {
+      "period": "2016\u20132019 (stable)",
+      "model": "Seasonal naive",
+      "h": 12,
+      "mae": 1.9370414710161243
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "ETS",
+      "h": 1,
+      "mae": 0.47358104004699003
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "ETS",
+      "h": 3,
+      "mae": 1.157999695757489
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "ETS",
+      "h": 6,
+      "mae": 1.4716920014046746
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "ETS",
+      "h": 12,
+      "mae": 2.2128252726726383
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 1,
+      "mae": 0.4656452509202935
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 3,
+      "mae": 1.2007934383885337
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 6,
+      "mae": 1.543583914444327
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 12,
+      "mae": 2.3703614943092
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 1,
+      "mae": 0.45428945257720565
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 3,
+      "mae": 1.2097523673152293
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 6,
+      "mae": 2.03869525585529
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 12,
+      "mae": 2.727756611870086
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 1,
+      "mae": 0.5223137848682474
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 3,
+      "mae": 1.4188729616154827
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 6,
+      "mae": 2.1148561894126403
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 12,
+      "mae": 3.30114202909294
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge (direct)",
+      "h": 1,
+      "mae": 0.47429088083452237
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge (direct)",
+      "h": 3,
+      "mae": 1.1505285796627096
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge (direct)",
+      "h": 6,
+      "mae": 1.5046429309466773
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge (direct)",
+      "h": 12,
+      "mae": 2.4607861141547818
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 1,
+      "mae": 0.46573152957219005
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 3,
+      "mae": 1.1528681287491271
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 6,
+      "mae": 1.5082176935605769
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 12,
+      "mae": 2.4174441497710997
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "SARIMA",
+      "h": 1,
+      "mae": 0.5041646495985144
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "SARIMA",
+      "h": 3,
+      "mae": 1.3014976545703696
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "SARIMA",
+      "h": 6,
+      "mae": 1.681814755630432
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "SARIMA",
+      "h": 12,
+      "mae": 2.613229483997953
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Seasonal naive",
+      "h": 1,
+      "mae": 0.7307884855462317
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Seasonal naive",
+      "h": 3,
+      "mae": 1.784046522988603
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Seasonal naive",
+      "h": 6,
+      "mae": 2.2015958125286903
+    },
+    {
+      "period": "2020\u20132021 (COVID)",
+      "model": "Seasonal naive",
+      "h": 12,
+      "mae": 3.30114202909294
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "ETS",
+      "h": 1,
+      "mae": 0.1745816093888778
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "ETS",
+      "h": 3,
+      "mae": 0.32526050826539765
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "ETS",
+      "h": 6,
+      "mae": 0.613409160397327
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "ETS",
+      "h": 12,
+      "mae": 1.0930682691160694
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 1,
+      "mae": 0.12416422175584106
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 3,
+      "mae": 0.2659436552008899
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 6,
+      "mae": 0.492383109933696
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 12,
+      "mae": 0.7398600530617959
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 1,
+      "mae": 0.15171859908603474
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 3,
+      "mae": 0.4330619826282877
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 6,
+      "mae": 0.7164519865952296
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Gradient boosting + PPI",
+      "h": 12,
+      "mae": 1.4165017371556115
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 1,
+      "mae": 0.12173309304030043
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 3,
+      "mae": 0.297516343360242
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 6,
+      "mae": 0.5480456287145266
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Naive (inflation persists)",
+      "h": 12,
+      "mae": 1.0188690186216067
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge (direct)",
+      "h": 1,
+      "mae": 0.12050867443316528
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge (direct)",
+      "h": 3,
+      "mae": 0.2718538225650709
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge (direct)",
+      "h": 6,
+      "mae": 0.5264859833683492
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge (direct)",
+      "h": 12,
+      "mae": 0.8481708140606987
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 1,
+      "mae": 0.13695020626468393
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 3,
+      "mae": 0.3351726301489595
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 6,
+      "mae": 0.5784203120039644
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Ridge + PPI (direct)",
+      "h": 12,
+      "mae": 0.8307810895298992
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "SARIMA",
+      "h": 1,
+      "mae": 0.11322470279667014
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "SARIMA",
+      "h": 3,
+      "mae": 0.24414718167614338
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "SARIMA",
+      "h": 6,
+      "mae": 0.45685764126266076
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "SARIMA",
+      "h": 12,
+      "mae": 0.7146819304222647
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Seasonal naive",
+      "h": 1,
+      "mae": 0.18702340239333926
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Seasonal naive",
+      "h": 3,
+      "mae": 0.4403989072428464
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Seasonal naive",
+      "h": 6,
+      "mae": 0.6388280745517381
+    },
+    {
+      "period": "2022\u20132026 (post-COVID)",
+      "model": "Seasonal naive",
+      "h": 12,
+      "mae": 1.0188690186216067
+    }
+  ],
+  "dm_vs_benchmark": [
+    {
+      "model": "Seasonal naive",
+      "h": 1,
+      "statistic": 2.2467642961960994,
+      "p_value": 0.026368150271210217,
+      "n": 129
+    },
+    {
+      "model": "ETS",
+      "h": 1,
+      "statistic": -0.3860082493980076,
+      "p_value": 0.7001313991804161,
+      "n": 129
+    },
+    {
+      "model": "SARIMA",
+      "h": 1,
+      "statistic": -1.4456576721841286,
+      "p_value": 0.1507172168368427,
+      "n": 129
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 1,
+      "statistic": -0.8326279195779325,
+      "p_value": 0.40660544325211423,
+      "n": 129
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 1,
+      "statistic": -1.4405879341121905,
+      "p_value": 0.15214276275133284,
+      "n": 129
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 1,
+      "statistic": -0.4836866084026037,
+      "p_value": 0.6294347352280335,
+      "n": 129
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 1,
+      "statistic": -2.208163549234193,
+      "p_value": 0.02901354958406398,
+      "n": 129
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 3,
+      "statistic": 1.6498573719255605,
+      "p_value": 0.10146289206427114,
+      "n": 127
+    },
+    {
+      "model": "ETS",
+      "h": 3,
+      "statistic": -1.499809155913266,
+      "p_value": 0.13616536514884184,
+      "n": 127
+    },
+    {
+      "model": "SARIMA",
+      "h": 3,
+      "statistic": -1.066561373349151,
+      "p_value": 0.2882093317866623,
+      "n": 127
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 3,
+      "statistic": -1.3735704922572294,
+      "p_value": 0.17201406374252542,
+      "n": 127
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 3,
+      "statistic": -1.2372849542626874,
+      "p_value": 0.2182822138431762,
+      "n": 127
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 3,
+      "statistic": 0.33737266609689864,
+      "p_value": 0.7363973497304387,
+      "n": 127
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 3,
+      "statistic": -1.8323294287397849,
+      "p_value": 0.06926364900467682,
+      "n": 127
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 6,
+      "statistic": 1.3625055771305368,
+      "p_value": 0.17552798383944662,
+      "n": 124
+    },
+    {
+      "model": "ETS",
+      "h": 6,
+      "statistic": -1.016569745146828,
+      "p_value": 0.31135360228908215,
+      "n": 124
+    },
+    {
+      "model": "SARIMA",
+      "h": 6,
+      "statistic": -1.474464980737004,
+      "p_value": 0.14291138689151503,
+      "n": 124
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 6,
+      "statistic": -0.9300334314628488,
+      "p_value": 0.3541754851667666,
+      "n": 124
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 6,
+      "statistic": -0.8651951920439718,
+      "p_value": 0.38861599639264194,
+      "n": 124
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 6,
+      "statistic": 0.7661922793450818,
+      "p_value": 0.44502983538903507,
+      "n": 124
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 6,
+      "statistic": -1.3434407369953707,
+      "p_value": 0.18160263169417729,
+      "n": 124
+    },
+    {
+      "model": "Seasonal naive",
+      "h": 12,
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "n": 118
+    },
+    {
+      "model": "ETS",
+      "h": 12,
+      "statistic": -0.9824108812509885,
+      "p_value": 0.3279246096513177,
+      "n": 118
+    },
+    {
+      "model": "SARIMA",
+      "h": 12,
+      "statistic": -1.4678506488493062,
+      "p_value": 0.14482799860274184,
+      "n": 118
+    },
+    {
+      "model": "Ridge (direct)",
+      "h": 12,
+      "statistic": -0.7501943687737191,
+      "p_value": 0.4546436156252092,
+      "n": 118
+    },
+    {
+      "model": "Ridge + PPI (direct)",
+      "h": 12,
+      "statistic": -0.8929713989849092,
+      "p_value": 0.3737055089381619,
+      "n": 118
+    },
+    {
+      "model": "Gradient boosting + PPI",
+      "h": 12,
+      "statistic": -0.280242469207393,
+      "p_value": 0.7797863789640448,
+      "n": 118
+    },
+    {
+      "model": "Ensemble (ETS + SARIMA + Ridge+PPI)",
+      "h": 12,
+      "statistic": -1.3094910364559664,
+      "p_value": 0.19293373493558968,
+      "n": 118
+    }
+  ],
+  "avg_mae_rank": {
+    "Ensemble (ETS + SARIMA + Ridge+PPI)": 0.7369,
+    "SARIMA": 0.7618,
+    "Ridge (direct)": 0.7891,
+    "Ridge + PPI (direct)": 0.7905,
+    "ETS": 0.7962,
+    "Naive (inflation persists)": 0.9236,
+    "Gradient boosting + PPI": 0.9452,
+    "Seasonal naive": 1.0443
+  },
+  "best_model": "Ensemble (ETS + SARIMA + Ridge+PPI)"
+}
